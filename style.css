@@ -120,6 +120,9 @@ h2{font-size:clamp(28px,3.4vw,38px);line-height:1.1}
 .essay-body{font-family:var(--serif);font-size:20px;line-height:1.7}
 .essay-body p{max-width:none;margin-bottom:1.15em}
 .essay-body p:first-child::first-letter{float:left;font-size:4.1em;line-height:.85;padding:6px 10px 0 0}
+.essay-body h2{font-size:26px;line-height:1.25;margin:2.2em 0 .7em}
+.disclosure{font-size:15px;line-height:1.55;color:var(--muted);font-style:italic;margin:-8px 0 36px;max-width:40em}
+.update-line{font-size:15px;line-height:1.55;color:var(--muted);margin:-24px 0 36px;max-width:40em}
 sup{font-family:var(--sans);font-size:.6em;line-height:0}
 sup a{color:var(--accent);padding:0 1px}
 .refs{margin-top:56px;padding-top:24px;border-top:1px solid var(--line)}
